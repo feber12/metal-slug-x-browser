@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-03T21:37:35.240Z",
+  "sourceDir": "/tmp/arena/tenants/67fd3d17-7968-467a-a954-919c1a50b601/sessions/a0f78dbc-119e-53a8-a050-e81205c8ca01/workspace/uploads",
+  "status": "visual-review-only",
+  "assets": [
+    {
+      "role": "sprites",
+      "file": "image.png",
+      "exists": true,
+      "width": 1818,
+      "height": 17959,
+      "format": "png",
+      "bytes": 4704807,
+      "license": "unknown",
+      "notes": "User-provided sheet. Requires frame-level validation before gameplay use."
+    },
+    {
+      "role": "backgrounds",
+      "file": "1_image.png",
+      "exists": true,
+      "width": 3963,
+      "height": 973,
+      "format": "png",
+      "bytes": 1423695,
+      "license": "unknown",
+      "notes": "User-provided sheet. Requires frame-level validation before gameplay use."
+    },
+    {
+      "role": "systemUi",
+      "file": "2_image.png",
+      "exists": true,
+      "width": 441,
+      "height": 527,
+      "format": "png",
+      "bytes": 55088,
+      "license": "unknown",
+      "notes": "User-provided sheet. Requires frame-level validation before gameplay use."
+    },
+    {
+      "role": "hud",
+      "file": "3_image.png",
+      "exists": true,
+      "width": 566,
+      "height": 1357,
+      "format": "png",
+      "bytes": 222786,
+      "license": "unknown",
+      "notes": "User-provided sheet. Requires frame-level validation before gameplay use."
+    },
+    {
+      "role": "logos",
+      "file": "4_image.png",
+      "exists": true,
+      "width": 1506,
+      "height": 1860,
+      "format": "png",
+      "bytes": 410408,
+      "license": "unknown",
+      "notes": "User-provided sheet. Requires frame-level validation before gameplay use."
+    }
+  ],
+  "missing": [
+    "animation-metadata",
+    "exact-character-variant-identification",
+    "mission-2-6-backgrounds",
+    "validated-bosses",
+    "licensed-audio",
+    "balance-tables",
+    "redistribution-permissions"
+  ]
+}

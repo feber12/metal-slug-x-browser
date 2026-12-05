@@ -1,0 +1,28 @@
+{
+  "name": "metal-slug-x-browser",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "F0/F1 base: asset pipeline + browser boot/preload preview for a Metal Slug X-inspired fan project.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "test": "vitest run",
+    "assets:audit": "node tools/assets/audit.mjs",
+    "assets:extract": "node tools/assets/extract.mjs",
+    "assets:validate": "node tools/assets/validate.mjs",
+    "assets:all": "npm run assets:audit && npm run assets:extract && npm run assets:validate"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "sharp": "^0.33.5",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0",
+    "vitest": "^3.0.0"
+  }
+}

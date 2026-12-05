@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "id": "msx.f1.preview",
+  "generatedAt": "2026-12-03T21:37:35.596Z",
+  "engineVersion": "0.1.0",
+  "atlas": "atlas.json",
+  "animations": "animations.json",
+  "assets": [
+    {
+      "id": "player.idle.0",
+      "source": "uploads/image.png",
+      "sourceRect": {
+        "x": 8,
+        "y": 692,
+        "w": 34,
+        "h": 40
+      },
+      "license": "user-provided",
+      "notes": "Idle candidate from first sprite column. Variant not yet identified."
+    },
+    {
+      "id": "player.idle.1",
+      "source": "uploads/image.png",
+      "sourceRect": {
+        "x": 44,
+        "y": 692,
+        "w": 34,
+        "h": 40
+      },
+      "license": "user-provided",
+      "notes": "Idle candidate from first sprite column. Variant not yet identified."
+    },
+    {
+      "id": "player.idle.2",
+      "source": "uploads/image.png",
+      "sourceRect": {
+        "x": 78,
+        "y": 692,
+        "w": 34,
+        "h": 40
+      },
+      "license": "user-provided",
+      "notes": "Idle candidate from first sprite column. Variant not yet identified."
+    },
+    {
+      "id": "player.idle.3",
+      "source": "uploads/image.png",
+      "sourceRect": {
+        "x": 112,
+        "y": 692,
+        "w": 34,
+        "h": 40
+      },
+      "license": "user-provided",
+      "notes": "Idle candidate from first sprite column. Variant not yet identified."
+    },
+    {
+      "id": "player.run.0",
+      "source": "uploads/image.png",
+      "sourceRect": {
+        "x": 8,
+        "y": 776,
+        "w": 38,
+        "h": 42
+      },
+      "license": "user-provided",
+      "notes": "Run candidate from first sprite column. Variant not yet identified."
+    },
+    {
+      "id": "player.run.1",
+      "source": "uploads/image.png",
+      "sourceRect": {
+        "x": 46,
+        "y": 776,
+        "w": 38,
+        "h": 42
+      },
+      "license": "user-provided",
+      "notes": "Run candidate from first sprite column. Variant not yet identified."
+    },
+    {
+      "id": "player.run.2",
+      "source": "uploads/image.png",
+      "sourceRect": {
+        "x": 84,
+        "y": 776,
+        "w": 38,
+        "h": 42
+      },
+      "license": "user-provided",
+      "notes": "Run candidate from first sprite column. Variant not yet identified."
+    },
+    {
+      "id": "player.run.3",
+      "source": "uploads/image.png",
+      "sourceRect": {
+        "x": 122,
+        "y": 776,
+        "w": 38,
+        "h": 42
+      },
+      "license": "user-provided",
+      "notes": "Run candidate from first sprite column. Variant not yet identified."
+    },
+    {
+      "id": "bg.dunes",
+      "source": "uploads/1_image.png",
+      "sourceRect": {
+        "x": 0,
+        "y": 515,
+        "w": 1010,
+        "h": 80
+      },
+      "license": "user-provided",
+      "notes": "Desert dunes strip. Seams and parallax scale not yet validated."
+    }
+  ],
+  "checksums": {
+    "atlas.png": "f21e7755e699f9d89d418b392c5ccacc99da34ec163afa3b4531bab1717d7f2b",
+    "atlas.json": "0538bc63df850c383eef37b7e70514f9e4cc4dd62b737d815534264e57b9c5aa",
+    "animations.json": "81445f6d513fa1ad6d764c989386e424222775d9cbf8e07fe0b55b5e7618f493"
+  },
+  "warnings": []
+}

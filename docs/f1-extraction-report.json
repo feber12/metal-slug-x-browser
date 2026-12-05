@@ -1,0 +1,82 @@
+{
+  "generatedAt": "2026-12-03T21:37:35.596Z",
+  "frames": [
+    {
+      "id": "player.idle.0",
+      "x": 2,
+      "y": 2,
+      "w": 34,
+      "h": 40,
+      "opaquePixels": 650
+    },
+    {
+      "id": "player.idle.1",
+      "x": 38,
+      "y": 2,
+      "w": 34,
+      "h": 40,
+      "opaquePixels": 639
+    },
+    {
+      "id": "player.idle.2",
+      "x": 74,
+      "y": 2,
+      "w": 34,
+      "h": 40,
+      "opaquePixels": 639
+    },
+    {
+      "id": "player.idle.3",
+      "x": 110,
+      "y": 2,
+      "w": 34,
+      "h": 40,
+      "opaquePixels": 619
+    },
+    {
+      "id": "player.run.0",
+      "x": 146,
+      "y": 2,
+      "w": 38,
+      "h": 42,
+      "opaquePixels": 653
+    },
+    {
+      "id": "player.run.1",
+      "x": 186,
+      "y": 2,
+      "w": 38,
+      "h": 42,
+      "opaquePixels": 630
+    },
+    {
+      "id": "player.run.2",
+      "x": 226,
+      "y": 2,
+      "w": 38,
+      "h": 42,
+      "opaquePixels": 607
+    },
+    {
+      "id": "player.run.3",
+      "x": 266,
+      "y": 2,
+      "w": 38,
+      "h": 42,
+      "opaquePixels": 615
+    },
+    {
+      "id": "bg.dunes",
+      "x": 306,
+      "y": 2,
+      "w": 1010,
+      "h": 80,
+      "opaquePixels": 54455
+    }
+  ],
+  "atlas": {
+    "width": 1318,
+    "height": 84
+  },
+  "warnings": []
+}

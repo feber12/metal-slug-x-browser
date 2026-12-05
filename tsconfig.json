@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "types": ["vite/client", "node"],
+    "baseUrl": ".",
+    "paths": {
+      "@msx/core": ["packages/core/src"],
+      "@msx/core/*": ["packages/core/src/*"],
+      "@msx/schemas": ["packages/schemas/src"],
+      "@msx/schemas/*": ["packages/schemas/src/*"],
+      "@msx/content": ["packages/content/src"],
+      "@msx/content/*": ["packages/content/src/*"]
+    }
+  },
+  "include": ["apps/web/src", "packages", "tests", "vite.config.ts"]
+}
